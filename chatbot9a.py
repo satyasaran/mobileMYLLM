@@ -459,8 +459,7 @@ header {visibility: hidden;}
 """, unsafe_allow_html=True)
 
 # --- Configuration ---
-HF_TOKEN = "YOUR_TOKEN_HERE"  # Replace with your actual token
-
+HF_TOKEN = st.secrets["HF_TOKEN"]  # <-- safe, no key in GitHub
 
 
 client = OpenAI(
